@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Entities\privilege\**" />
+    <Compile Remove="Repositories\Auth\**" />
+    <Compile Remove="Repositories\privilage\**" />
+    <EmbeddedResource Remove="Entities\privilege\**" />
+    <EmbeddedResource Remove="Repositories\Auth\**" />
+    <EmbeddedResource Remove="Repositories\privilage\**" />
+    <None Remove="Entities\privilege\**" />
+    <None Remove="Repositories\Auth\**" />
+    <None Remove="Repositories\privilage\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer.NetTopologySuite" Version="9.0.10" />
+  </ItemGroup>
+
+</Project>
